@@ -1,0 +1,389 @@
+ * {
+        box-sizing: border-box;
+    }
+
+/* Главная страница */
+
+body {
+        background-color: #08080a;
+        color: white;
+        font-family: Arial;
+        text-align: center;
+    }
+
+    h1 {
+        color: #e10600;
+        font-size: 45px;
+    }
+
+    p {
+        font-size: 22px;
+    }
+    nav {
+        background-color: #22222e;
+        padding: 20px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 15px;
+        font-size: 20px;
+    }
+
+    nav a:hover {
+        color: #e10600;
+    }
+
+    h2 {
+        color: white;
+        font-size: 32px;
+        margin-top: 40px;
+    }
+
+    .news1 h3 {
+        color: #e10600;
+        font-size: 25px;
+    }
+
+    .news1 img {
+        width: 100%;
+        border-radius: 8px;
+        margin-top: 10px;
+    }
+
+    .news2 {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        justify-content: start;
+        gap: 20px;
+        width: 100%;
+        margin: 0;
+    }
+
+    .news1 {
+        background-color: #22222e;
+        border: 2px solid #e10600;
+        border-radius: 12px;
+        padding: 20px;
+        width: auto;
+        margin: 0;
+        max-height: 800px;
+        box-sizing: border-box;
+    }
+
+    .stage1 h3 {
+        color: white;
+        font-size: 25px;
+    }
+
+    .stage1 img {
+        width: 100%;
+        border-radius: 8px;
+        margin-top: 10px;
+    }
+
+    .stage1 {
+        background-color: #22222e;
+        border: 2px solid #e10600;
+        border-radius: 12px;
+        padding: 20px;
+        width: auto;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .stage2 {
+        border: 2px solid #e10600;
+        border-radius: 12px;
+        padding: 20px;
+        width: auto;
+        margin: 10px;
+        box-sizing: border-box;
+    }
+
+    .stage2 img {
+        width: 100%;
+        border-radius: 8px;
+        display: block;
+    }
+
+    .news-column h4 {
+        color: white;
+        font-size: 20px;
+    }
+
+    .news-column a {
+        color: white;
+        text-decoration: none;
+    }
+
+
+    .news-column a:hover {
+        color:#e10600;
+    }
+
+    .news-titles {
+        background-color: #22222e;
+        border: 2px solid #e10600;
+        border-radius: 12px;
+        padding: 0;
+        width: auto;
+        margin: 15px;
+        max-height: auto;
+        box-sizing: border-box;
+    }
+
+    .stage-titles {
+        background-color: #22222e;
+        border: 2px solid #e10600;
+        border-radius: 12px;
+        padding: 0;
+        width: auto;
+        margin: 15px;
+        max-height: auto;
+        box-sizing: border-box;
+    }
+
+/* Страница команд */
+
+    .comands-titles h1 {
+        color: white;
+        font-size: 45px;
+    }
+
+    h3 {
+        color: #ff615b;
+        font-size: 32px;
+        margin-top: 40px;
+    }
+
+    .team h4 {
+        color: #e10600;
+        font-size: 25px;
+    }
+
+    .team img {
+        width: 100%;
+        height: 150px;
+        border-radius: 8px;
+        margin-top: 10px;
+    }
+
+    .teams {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+
+    .team {
+        background-color: #22222e;
+        border: 2px solid #e10600;
+        border-radius: 12px;
+        padding: 20px;
+        width: 320px;
+        margin: 20px 0;
+    }
+
+    .team a {
+        color: white;
+        text-decoration: none;
+    }
+
+    .team a:hover {
+        color:#e10600;
+    }
+
+    .comands-titles {
+        background-color: #22222e;
+        border: 2px solid #e10600;
+        border-radius: 12px;
+        width: auto;
+        margin: 10px;
+    }
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .team {
+        width: 90%;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    .content-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .news2 {
+        grid-template-columns: 1fr;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .brand {
+        position: static;
+        transform: none;
+        text-align: center;
+    }
+
+    .tagline {
+        text-align: center;
+    }
+
+    .header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .header nav a {
+        font-size: 18px;
+    }
+}
+
+.team {
+    transition: 0.3s;
+}
+
+.team:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #e10600;
+}
+
+.news1 {
+    transition: 0.3s;
+}
+
+.news1:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #e10600;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.team, .news1, .stage1, .stage2 {
+    animation: appear 0.8s ease;
+}
+
+.header {
+    background-color: #22222e;
+    padding: 2px 15px;
+    border-bottom: 3px solid #e10600;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+/* ЛОГОТИП И СЛОГАН */
+
+.brand {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.logo {
+    display: flex;
+    gap: 8px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #e10600;
+}
+
+.logo span {
+    color: white;
+}
+
+.tagline {
+    color: white;
+    font-size: 15px;
+    font-weight: normal;
+    margin: 3px 0 0;
+    text-align: left;
+}
+
+/* НАВИГАЦИЯ */
+
+.header nav {
+    display: flex;
+    gap: 15px;
+}
+
+.header nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 28px;
+    transition: 0.3s;
+}
+
+.header nav a:hover {
+    color: #e10600;
+}
+
+.content-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+    padding: 0 20px;
+}
+
+.news-title, .stage-title {
+    text-align: center;
+    font-size: 28px;
+    margin: 30px 0 20px;
+}
+
+body {
+    position: relative;
+    background: #111;
+    min-height: 100vh;
+}
+
+/* Размытый фон */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background-image: url("#");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    filter: blur(5px);
+    transform: scale(1.05);
+    z-index: -1;
+}
